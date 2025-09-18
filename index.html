@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RentalMobilKu - Sewa Mobil Nyaman & Terpercaya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.2));
+        }
+        .cta-gradient {
+            background: linear-gradient(to right, rgba(17, 24, 39, 0.9), rgba(55, 65, 81, 0.9));
+        }
+        /* Efek Ken Burns untuk gambar hero */
+        @keyframes kenburns {
+            0% {
+                transform: scale(1.1);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+        .animate-kenburns {
+            animation: kenburns 20s ease-out infinite alternate;
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-700">
+
+    <!-- ===== Header & Navigasi ===== -->
+    <header class="bg-white/80 backdrop-blur-lg fixed top-0 left-0 right-0 z-50 shadow-sm">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#" class="text-2xl font-bold text-slate-800">
+                    Rental<span class="text-amber-500">MobilKu</span>
+                </a>
+                
+                <!-- Navigasi Desktop -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#beranda" class="text-slate-600 hover:text-amber-500 transition-colors duration-300">Beranda</a>
+                    <a href="#armada" class="text-slate-600 hover:text-amber-500 transition-colors duration-300">Armada</a>
+                    <a href="#tentang" class="text-slate-600 hover:text-amber-500 transition-colors duration-300">Tentang Kami</a>
+                    <a href="#testimoni" class="text-slate-600 hover:text-amber-500 transition-colors duration-300">Testimoni</a>
+                    <a href="#kontak" class="text-slate-600 hover:text-amber-500 transition-colors duration-300">Hubungi Kami</a>
+                </nav>
+
+                <div class="flex items-center space-x-4">
+                    <a href="#booking" class="hidden md:inline-block bg-amber-500 text-white font-semibold px-5 py-2 rounded-lg hover:bg-amber-600 transition-colors duration-300 shadow-md">
+                        Booking Sekarang
+                    </a>
+                    
+                    <!-- Tombol Hamburger Mobile -->
+                    <button id="hamburger-btn" class="md:hidden p-2 rounded-md hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-slate-400">
+                        <i data-lucide="menu" class="h-6 w-6 text-slate-800"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200">
+            <nav class="flex flex-col items-center space-y-4 p-5">
+                <a href="#beranda" class="text-slate-600 hover:text-amber-500">Beranda</a>
+                <a href="#armada" class="text-slate-600 hover:text-amber-500">Armada</a>
+                <a href="#tentang" class="text-slate-600 hover:text-amber-500">Tentang Kami</a>
+                <a href="#testimoni" class="text-slate-600 hover:text-amber-500">Testimoni</a>
+                <a href="#kontak" class="text-slate-600 hover:text-amber-500">Hubungi Kami</a>
+                <a href="#booking" class="mt-4 w-full text-center bg-amber-500 text-white font-semibold px-5 py-2 rounded-lg hover:bg-amber-600 transition-colors duration-300">
+                    Booking Sekarang
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===== Hero Section ===== -->
+        <section id="beranda" class="relative h-screen flex items-center justify-center text-white text-center">
+            <div class="absolute inset-0 bg-slate-900 overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1617469730303-0574135548f0?q=80&w=2070&auto=format&fit=crop" 
+                     alt="[Gambar mobil Toyota Alphard hitam mewah]" 
+                     class="w-full h-full object-cover opacity-60 animate-kenburns">
+            </div>
+            <div class="absolute inset-0 hero-gradient"></div>
+            <div class="relative z-10 p-6">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4 leading-tight" style="text-shadow: 2px 2px 8px rgba(0,0,0,0.7);">
+                    Sewa Mobil Nyaman & Terpercaya
+                </h1>
+                <p class="text-lg md:text-xl max-w-2xl mx-auto mb-8" style="text-shadow: 1px 1px 4px rgba(0,0,0,0.7);">
+                    Armada lengkap, harga transparan, dan layanan pelanggan profesional siap 24 jam untuk perjalanan Anda.
+                </p>
+                <a href="#booking" class="bg-amber-500 text-slate-900 font-bold px-8 py-4 rounded-lg text-lg hover:bg-amber-400 transition-all duration-300 transform hover:scale-105 shadow-xl">
+                    Booking Sekarang
+                </a>
+            </div>
+        </section>
+
+        <!-- ===== Armada Kami ===== -->
+        <section id="armada" class="py-20 bg-slate-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-800">Armada Pilihan Kami</h2>
+                    <p class="mt-4 text-slate-600 max-w-xl mx-auto">Jelajahi berbagai pilihan mobil berkualitas yang siap menemani perjalanan Anda dengan nyaman.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Kartu Mobil 1 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <img src="https://images.unsplash.com/photo-1619401416712-4c63640a3319?q=80&w=2070&auto=format&fit=crop" alt="[Gambar mobil Toyota Avanza 2023]" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-800">Toyota Avanza 2023</h3>
+                            <div class="mt-4 grid grid-cols-2 gap-x-4 gap-y-2 text-sm text-slate-600">
+                                <span class="flex items-center"><i data-lucide="cog" class="w-4 h-4 mr-2 text-amber-500"></i>Manual</span>
+                                <span class="flex items-center"><i data-lucide="users" class="w-4 h-4 mr-2 text-amber-500"></i>7 Penumpang</span>
+                                <span class="flex items-center"><i data-lucide="snowflake" class="w-4 h-4 mr-2 text-amber-500"></i>AC Dingin</span>
+                                <span class="flex items-center"><i data-lucide="user-check" class="w-4 h-4 mr-2 text-amber-500"></i>Driver Opsional</span>
+                            </div>
+                            <p class="mt-4 text-lg font-semibold text-slate-800">Mulai dari <span class="text-amber-600">Rp 500.000 / hari</span></p>
+                            <a href="#booking" class="mt-6 block w-full text-center bg-slate-800 text-white font-semibold py-3 rounded-lg hover:bg-slate-700 transition-colors">Pesan Sekarang</a>
+                        </div>
+                    </div>
+                    <!-- Kartu Mobil 2 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?q=80&w=2070&auto=format&fit=crop" alt="[Gambar mobil Honda CRV putih]" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-800">Honda CR-V 2024</h3>
+                            <div class="mt-4 grid grid-cols-2 gap-x-4 gap-y-2 text-sm text-slate-600">
+                                <span class="flex items-center"><i data-lucide="cog" class="w-4 h-4 mr-2 text-amber-500"></i>Otomatis</span>
+                                <span class="flex items-center"><i data-lucide="users" class="w-4 h-4 mr-2 text-amber-500"></i>5 Penumpang</span>
+                                <span class="flex items-center"><i data-lucide="snowflake" class="w-4 h-4 mr-2 text-amber-500"></i>AC Dingin</span>
+                                <span class="flex items-center"><i data-lucide="user-check" class="w-4 h-4 mr-2 text-amber-500"></i>Driver Opsional</span>
+                            </div>
+                            <p class="mt-4 text-lg font-semibold text-slate-800">Mulai dari <span class="text-amber-600">Rp 800.000 / hari</span></p>
+                            <a href="#booking" class="mt-6 block w-full text-center bg-slate-800 text-white font-semibold py-3 rounded-lg hover:bg-slate-700 transition-colors">Pesan Sekarang</a>
+                        </div>
+                    </div>
+                    <!-- Kartu Mobil 3 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <img src="https://images.unsplash.com/photo-1628519198759-4d8b51d45f3c?q=80&w=1932&auto=format&fit=crop" alt="[Gambar mobil Mitsubishi Pajero Sport]" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-800">Mitsubishi Pajero Sport</h3>
+                             <div class="mt-4 grid grid-cols-2 gap-x-4 gap-y-2 text-sm text-slate-600">
+                                <span class="flex items-center"><i data-lucide="cog" class="w-4 h-4 mr-2 text-amber-500"></i>Otomatis</span>
+                                <span class="flex items-center"><i data-lucide="users" class="w-4 h-4 mr-2 text-amber-500"></i>7 Penumpang</span>
+                                <span class="flex items-center"><i data-lucide="snowflake" class="w-4 h-4 mr-2 text-amber-500"></i>AC Dingin</span>
+                                <span class="flex items-center"><i data-lucide="user-check" class="w-4 h-4 mr-2 text-amber-500"></i>Driver Opsional</span>
+                            </div>
+                            <p class="mt-4 text-lg font-semibold text-slate-800">Mulai dari <span class="text-amber-600">Rp 1.200.000 / hari</span></p>
+                            <a href="#booking" class="mt-6 block w-full text-center bg-slate-800 text-white font-semibold py-3 rounded-lg hover:bg-slate-700 transition-colors">Pesan Sekarang</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Kenapa Memilih Kami & Form Booking ===== -->
+        <section id="tentang" class="py-20 bg-white">
+            <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+                <!-- Sisi Kiri: Keunggulan -->
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-800 mb-8">Kenapa Memilih Kami?</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-amber-100 text-amber-600 p-3 rounded-full">
+                                <i data-lucide="car" class="w-6 h-6"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-semibold text-slate-800">Armada Terbaru</h4>
+                                <p class="text-slate-600 mt-1">Kami menyediakan mobil-mobil keluaran terbaru yang terawat baik untuk kenyamanan Anda.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-amber-100 text-amber-600 p-3 rounded-full">
+                                <i data-lucide="badge-percent" class="w-6 h-6"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-semibold text-slate-800">Harga Jujur & Transparan</h4>
+                                <p class="text-slate-600 mt-1">Tidak ada biaya tersembunyi. Harga yang Anda lihat adalah harga yang Anda bayar.</p>
+                            </div>
+                        </div>
+                         <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-amber-100 text-amber-600 p-3 rounded-full">
+                                <i data-lucide="smile" class="w-6 h-6"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-semibold text-slate-800">Driver Ramah & Profesional</h4>
+                                <p class="text-slate-600 mt-1">Driver kami berpengalaman, sopan, dan mengutamakan keselamatan penumpang.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-amber-100 text-amber-600 p-3 rounded-full">
+                                <i data-lucide="clock" class="w-6 h-6"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-semibold text-slate-800">Layanan 24 Jam</h4>
+                                <p class="text-slate-600 mt-1">Tim kami siap melayani kebutuhan rental mobil Anda kapan saja, 24/7.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sisi Kanan: Form Booking -->
+                <div id="booking" class="bg-slate-50 p-8 rounded-xl shadow-2xl">
+                    <h3 class="text-2xl font-bold text-slate-800 mb-6 text-center">Form Booking Cepat</h3>
+                    <form action="#" class="space-y-4">
+                        <div>
+                            <label for="lokasi-jemput" class="block text-sm font-medium text-slate-700 mb-1">Lokasi Jemput</label>
+                            <input type="text" id="lokasi-jemput" placeholder="Contoh: Bandara Soekarno Hatta" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-amber-500 focus:border-amber-500">
+                        </div>
+                         <div>
+                            <label for="tanggal-jemput" class="block text-sm font-medium text-slate-700 mb-1">Tanggal & Jam Jemput</label>
+                            <input type="datetime-local" id="tanggal-jemput" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-amber-500 focus:border-amber-500">
+                        </div>
+                        <div>
+                            <label for="lokasi-antar" class="block text-sm font-medium text-slate-700 mb-1">Lokasi Antar</label>
+                            <input type="text" id="lokasi-antar" placeholder="Contoh: Hotel Indonesia Kempinski" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-amber-500 focus:border-amber-500">
+                        </div>
+                        <div>
+                            <label for="pilih-mobil" class="block text-sm font-medium text-slate-700 mb-1">Pilih Mobil</label>
+                            <select id="pilih-mobil" class="w-full px-4 py-3 border border-slate-300 rounded-lg bg-white focus:ring-amber-500 focus:border-amber-500">
+                                <option>Toyota Avanza</option>
+                                <option>Honda CR-V</option>
+                                <option>Mitsubishi Pajero Sport</option>
+                                <option>Toyota Alphard</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="driver" class="block text-sm font-medium text-slate-700 mb-1">Layanan Driver</label>
+                            <select id="driver" class="w-full px-4 py-3 border border-slate-300 rounded-lg bg-white focus:ring-amber-500 focus:border-amber-500">
+                                <option>Dengan Driver</option>
+                                <option>Tanpa Driver (Lepas Kunci)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full bg-amber-500 text-slate-900 font-bold py-4 rounded-lg hover:bg-amber-600 transition-colors duration-300 text-lg">
+                            Cek Ketersediaan
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ===== Testimoni Pelanggan ===== -->
+        <section id="testimoni" class="py-20 bg-slate-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-800">Apa Kata Pelanggan Kami</h2>
+                    <p class="mt-4 text-slate-600 max-w-xl mx-auto">Kepuasan Anda adalah prioritas utama kami. Lihat pengalaman mereka bersama RentalMobilKu.</p>
+                </div>
+                
+                <div class="relative max-w-2xl mx-auto">
+                    <div id="slider-container" class="overflow-hidden">
+                        <div id="slider-track" class="flex transition-transform duration-500 ease-in-out">
+                            <!-- Slide 1 -->
+                            <div class="w-full flex-shrink-0 px-4">
+                                <div class="bg-white p-8 rounded-lg shadow-md text-center">
+                                    <img src="https://i.pravatar.cc/100?u=a" alt="[Foto pelanggan Budi Santoso]" class="w-20 h-20 rounded-full mx-auto mb-4 border-4 border-amber-200">
+                                    <div class="flex justify-center text-amber-500 mb-4">
+                                        ★★★★★
+                                    </div>
+                                    <p class="text-slate-600 italic">"Pelayanannya sangat memuaskan! Mobilnya bersih, wangi, dan drivernya sangat ramah. Perjalanan bisnis saya jadi lancar. Recommended!"</p>
+                                    <h4 class="font-bold text-slate-800 mt-6">Budi Santoso</h4>
+                                    <p class="text-sm text-slate-500">CEO, Tech Corp</p>
+                                </div>
+                            </div>
+                             <!-- Slide 2 -->
+                            <div class="w-full flex-shrink-0 px-4">
+                                <div class="bg-white p-8 rounded-lg shadow-md text-center">
+                                    <img src="https://i.pravatar.cc/100?u=b" alt="[Foto pelanggan Citra Lestari]" class="w-20 h-20 rounded-full mx-auto mb-4 border-4 border-amber-200">
+                                    <div class="flex justify-center text-amber-500 mb-4">
+                                        ★★★★★
+                                    </div>
+                                    <p class="text-slate-600 italic">"Bookingnya mudah dan cepat. Harga juga transparan, tidak ada tambahan aneh-aneh. Mobil Avanza-nya pas banget buat liburan keluarga."</p>
+                                    <h4 class="font-bold text-slate-800 mt-6">Citra Lestari</h4>
+                                    <p class="text-sm text-slate-500">Ibu Rumah Tangga</p>
+                                </div>
+                            </div>
+                             <!-- Slide 3 -->
+                            <div class="w-full flex-shrink-0 px-4">
+                                <div class="bg-white p-8 rounded-lg shadow-md text-center">
+                                    <img src="https://i.pravatar.cc/100?u=c" alt="[Foto pelanggan David Lee]" class="w-20 h-20 rounded-full mx-auto mb-4 border-4 border-amber-200">
+                                    <div class="flex justify-center text-amber-500 mb-4">
+                                        ★★★★☆
+                                    </div>
+                                    <p class="text-slate-600 italic">"Servisnya oke, mobil CR-V nya nyaman banget buat perjalanan jauh. Sedikit masukan, mungkin bisa ditambah opsi pembayaran digital. Overall mantap!"</p>
+                                    <h4 class="font-bold text-slate-800 mt-6">David Lee</h4>
+                                    <p class="text-sm text-slate-500">Fotografer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                     <!-- Tombol Navigasi Slider -->
+                    <button id="prev-btn" class="absolute top-1/2 -left-4 md:-left-12 transform -translate-y-1/2 bg-white p-2 rounded-full shadow-md hover:bg-slate-100">
+                        <i data-lucide="chevron-left" class="w-6 h-6 text-slate-700"></i>
+                    </button>
+                    <button id="next-btn" class="absolute top-1/2 -right-4 md:-right-12 transform -translate-y-1/2 bg-white p-2 rounded-full shadow-md hover:bg-slate-100">
+                        <i data-lucide="chevron-right" class="w-6 h-6 text-slate-700"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Call To Action Section ===== -->
+        <section class="relative py-20 bg-slate-800">
+             <div class="absolute inset-0">
+                <img src="https://images.unsplash.com/photo-1599912027806-cfec9f5944b6?q=80&w=2070&auto=format&fit=crop" 
+                     alt="[Gambar interior mobil mewah]" 
+                     class="w-full h-full object-cover opacity-20">
+            </div>
+            <div class="relative z-10 container mx-auto px-6 text-center text-white">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Siap Jalan Kapan Saja?</h2>
+                <p class="text-lg mb-8 max-w-xl mx-auto">Jangan tunda perjalanan Anda. Hubungi kami sekarang untuk mendapatkan penawaran terbaik!</p>
+                <a href="https://wa.me/6281234567890" target="_blank" class="bg-green-500 text-white font-bold px-8 py-4 rounded-lg text-lg hover:bg-green-600 transition-all duration-300 transform hover:scale-105 shadow-xl inline-flex items-center">
+                    <i data-lucide="phone" class="w-6 h-6 mr-3"></i>
+                    Hubungi via WhatsApp
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer id="kontak" class="bg-slate-900 text-slate-300">
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Info Kontak -->
+                <div class="col-span-1 md:col-span-2 lg:col-span-1">
+                    <h4 class="text-xl font-bold text-white mb-4">
+                        Rental<span class="text-amber-500">MobilKu</span>
+                    </h4>
+                    <p class="text-slate-400">Jl. Sudirman Kav. 52-53, Jakarta Selatan, Indonesia 12190</p>
+                    <ul class="mt-4 space-y-2">
+                        <li class="flex items-center"><i data-lucide="phone" class="w-4 h-4 mr-2 text-amber-500"></i>(021) 123-4567</li>
+                        <li class="flex items-center"><i data-lucide="smartphone" class="w-4 h-4 mr-2 text-amber-500"></i>0812-3456-7890</li>
+                        <li class="flex items-center"><i data-lucide="mail" class="w-4 h-4 mr-2 text-amber-500"></i>info@rentalmobilku.com</li>
+                    </ul>
+                </div>
+
+                <!-- Link Cepat -->
+                <div>
+                    <h5 class="text-lg font-semibold text-white mb-4">Link Cepat</h5>
+                    <ul class="space-y-2">
+                        <li><a href="#armada" class="hover:text-amber-500 transition-colors">Armada</a></li>
+                        <li><a href="#booking" class="hover:text-amber-500 transition-colors">Booking</a></li>
+                        <li><a href="#testimoni" class="hover:text-amber-500 transition-colors">Testimoni</a></li>
+                        <li><a href="#tentang" class="hover:text-amber-500 transition-colors">Tentang Kami</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Layanan -->
+                 <div>
+                    <h5 class="text-lg font-semibold text-white mb-4">Layanan</h5>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-amber-500 transition-colors">Sewa Harian</a></li>
+                        <li><a href="#" class="hover:text-amber-500 transition-colors">Sewa Bulanan</a></li>
+                        <li><a href="#" class="hover:text-amber-500 transition-colors">Antar Jemput Bandara</a></li>
+                        <li><a href="#" class="hover:text-amber-500 transition-colors">Perjalanan Dinas</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Sosial Media -->
+                <div>
+                     <h5 class="text-lg font-semibold text-white mb-4">Ikuti Kami</h5>
+                     <div class="flex space-x-4">
+                         <a href="#" class="bg-slate-700 p-2 rounded-full hover:bg-amber-500 transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                         <a href="#" class="bg-slate-700 p-2 rounded-full hover:bg-amber-500 transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                         <a href="#" class="bg-slate-700 p-2 rounded-full hover:bg-amber-500 transition-colors"><i data-lucide="twitter" class="w-5 h-5"></i></a>
+                     </div>
+                </div>
+            </div>
+
+            <div class="mt-10 border-t border-slate-700 pt-6 text-center text-slate-500 text-sm">
+                <p>&copy; 2025 RentalMobilKu. Semua Hak Cipta Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Inisialisasi ikon Lucide
+        lucide.createIcons();
+
+        // Fungsionalitas Hamburger Menu
+        const hamburgerBtn = document.getElementById('hamburger-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        hamburgerBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Fungsionalitas Slider Testimoni
+        const sliderTrack = document.getElementById('slider-track');
+        const slides = Array.from(sliderTrack.children);
+        const nextBtn = document.getElementById('next-btn');
+        const prevBtn = document.getElementById('prev-btn');
+        let currentIndex = 0;
+
+        const updateSliderPosition = () => {
+            const slideWidth = slides[0].getBoundingClientRect().width;
+            sliderTrack.style.transform = `translateX(-${currentIndex * slideWidth}px)`;
+        };
+
+        nextBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex + 1) % slides.length;
+            updateSliderPosition();
+        });
+
+        prevBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+            updateSliderPosition();
+        });
+        
+        // Update posisi slider saat ukuran window berubah
+        window.addEventListener('resize', updateSliderPosition);
+        
+        // Atur interval untuk auto-slide setiap 5 detik
+        setInterval(() => {
+            currentIndex = (currentIndex + 1) % slides.length;
+            updateSliderPosition();
+        }, 5000);
+    </script>
+</body>
+</html>
+
